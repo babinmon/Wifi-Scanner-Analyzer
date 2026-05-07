@@ -1,0 +1,753 @@
+{
+  "report_type": "WiFi Security Assessment",
+  "generated_at": "2026-03-04 21:58:05",
+  "generated_timestamp": 1772661485.0488462,
+  "version": "1.0",
+  "summary": {
+    "total_networks": 18,
+    "environment_risk_level": "SAFE",
+    "average_risk_score": 8.3,
+    "open_networks": 0,
+    "wep_networks": 0,
+    "wps_enabled_count": 0,
+    "encryption_distribution": {
+      "WPA2": 18
+    },
+    "risk_distribution": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "SAFE": 18
+    }
+  },
+  "networks": [
+    {
+      "id": 92,
+      "scan_id": 15,
+      "bssid": "42:6A:1A:8C:E5:A8",
+      "ssid": "OnePlus Nord 4",
+      "channel": 1,
+      "frequency": 2.412,
+      "signal_strength": -30,
+      "signal_percent": 100,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.3301218
+    },
+    {
+      "id": 93,
+      "scan_id": 15,
+      "bssid": "00:FC:BA:32:88:01",
+      "ssid": "PSG",
+      "channel": 1,
+      "frequency": 2.412,
+      "signal_strength": -75,
+      "signal_percent": 50,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 9.0,
+      "extra": {},
+      "last_seen": 1772015540.330226
+    },
+    {
+      "id": 94,
+      "scan_id": 15,
+      "bssid": "A2:7E:25:63:C2:4E",
+      "ssid": "Nanthakumar",
+      "channel": 5,
+      "frequency": 2.432,
+      "signal_strength": -69,
+      "signal_percent": 62,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.3302808
+    },
+    {
+      "id": 95,
+      "scan_id": 15,
+      "bssid": "3E:3C:C4:6B:93:FA",
+      "ssid": "Viswanath\\xE2\\x80\\x99s iPhone",
+      "channel": 149,
+      "frequency": 5.745,
+      "signal_strength": -73,
+      "signal_percent": 54,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.3303406
+    },
+    {
+      "id": 96,
+      "scan_id": 15,
+      "bssid": "EE:21:75:61:4E:76",
+      "ssid": "Redmi Note 13",
+      "channel": 40,
+      "frequency": 5.2,
+      "signal_strength": -63,
+      "signal_percent": 74,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.3303833
+    },
+    {
+      "id": 97,
+      "scan_id": 15,
+      "bssid": "FE:A0:BA:08:31:65",
+      "ssid": "Madhubalan ",
+      "channel": 6,
+      "frequency": 2.437,
+      "signal_strength": -55,
+      "signal_percent": 90,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 24.0,
+      "extra": {},
+      "last_seen": 1772015540.3304307
+    },
+    {
+      "id": 98,
+      "scan_id": 15,
+      "bssid": "7E:4E:C4:1E:18:4D",
+      "ssid": "pooju",
+      "channel": 11,
+      "frequency": 2.462,
+      "signal_strength": -63,
+      "signal_percent": 74,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 24.0,
+      "extra": {},
+      "last_seen": 1772015540.3304713
+    },
+    {
+      "id": 99,
+      "scan_id": 15,
+      "bssid": "02:5A:0B:20:B3:B5",
+      "ssid": "poco ",
+      "channel": 11,
+      "frequency": 2.462,
+      "signal_strength": -72,
+      "signal_percent": 56,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.3305123
+    },
+    {
+      "id": 100,
+      "scan_id": 15,
+      "bssid": "3A:62:AB:11:18:AF",
+      "ssid": "Ridham",
+      "channel": 1,
+      "frequency": 2.412,
+      "signal_strength": -58,
+      "signal_percent": 84,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.33055
+    },
+    {
+      "id": 101,
+      "scan_id": 15,
+      "bssid": "D6:EC:78:62:DF:86",
+      "ssid": "STS",
+      "channel": 6,
+      "frequency": 2.437,
+      "signal_strength": -68,
+      "signal_percent": 64,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 24.0,
+      "extra": {},
+      "last_seen": 1772015540.3305905
+    },
+    {
+      "id": 102,
+      "scan_id": 15,
+      "bssid": "82:AF:BC:5A:C0:04",
+      "ssid": "POCO X3 Pro",
+      "channel": 11,
+      "frequency": 2.462,
+      "signal_strength": -61,
+      "signal_percent": 78,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.3306274
+    },
+    {
+      "id": 103,
+      "scan_id": 15,
+      "bssid": "D6:06:9A:C1:6C:12",
+      "ssid": "Apex2",
+      "channel": 11,
+      "frequency": 2.462,
+      "signal_strength": -50,
+      "signal_percent": 100,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.330665
+    },
+    {
+      "id": 104,
+      "scan_id": 15,
+      "bssid": "5A:20:0F:38:D8:01",
+      "ssid": "Splish Splash",
+      "channel": 48,
+      "frequency": 5.24,
+      "signal_strength": -61,
+      "signal_percent": 78,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.3306994
+    },
+    {
+      "id": 105,
+      "scan_id": 15,
+      "bssid": "00:FC:BA:32:72:A0",
+      "ssid": "\\x00\\x00\\x00\\x00",
+      "channel": 6,
+      "frequency": 2.437,
+      "signal_strength": -81,
+      "signal_percent": 38,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 9.0,
+      "extra": {},
+      "last_seen": 1772015540.3307345
+    },
+    {
+      "id": 106,
+      "scan_id": 15,
+      "bssid": "00:FC:BA:32:72:A1",
+      "ssid": "PSG",
+      "channel": 6,
+      "frequency": 2.437,
+      "signal_strength": -81,
+      "signal_percent": 38,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 9.0,
+      "extra": {},
+      "last_seen": 1772015540.330766
+    },
+    {
+      "id": 107,
+      "scan_id": 15,
+      "bssid": "92:F8:80:6A:22:DC",
+      "ssid": "Spark \\xF0\\x9F\\x92\\x99",
+      "channel": 6,
+      "frequency": 2.437,
+      "signal_strength": -67,
+      "signal_percent": 66,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 24.0,
+      "extra": {},
+      "last_seen": 1772015540.3308027
+    },
+    {
+      "id": 108,
+      "scan_id": 15,
+      "bssid": "5A:47:DC:66:54:9E",
+      "ssid": "iQOO Z9s 5G",
+      "channel": 13,
+      "frequency": 2.472,
+      "signal_strength": -61,
+      "signal_percent": 78,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 24.0,
+      "extra": {},
+      "last_seen": 1772015540.330838
+    },
+    {
+      "id": 109,
+      "scan_id": 15,
+      "bssid": "0E:3A:DB:3D:39:0A",
+      "ssid": "Dumari",
+      "channel": 40,
+      "frequency": 5.2,
+      "signal_strength": -66,
+      "signal_percent": 68,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1772015540.3308742
+    }
+  ],
+  "assessments": [
+    {
+      "bssid": "42:6A:1A:8C:E5:A8",
+      "ssid": "OnePlus Nord 4",
+      "risk_score": 17,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-001",
+          "severity": "MEDIUM",
+          "title": "High Signal Strength \u2014 Extends Beyond Premises",
+          "description": "Signal strength of -30 dBm indicates the network is accessible well beyond the intended area, increasing attack surface.",
+          "recommendation": "Reduce transmit power in router settings to limit coverage to your premises. Use directional antennas where possible.",
+          "cvss_score": 4.3
+        }
+      ],
+      "recommendations": [
+        "Reduce transmit power in router settings to limit coverage to your premises. Use directional antennas where possible.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"OnePlus Nord 4\" meets current security best practices (score: 17/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3316498
+    },
+    {
+      "bssid": "00:FC:BA:32:88:01",
+      "ssid": "PSG",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PSG\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.331665
+    },
+    {
+      "bssid": "A2:7E:25:63:C2:4E",
+      "ssid": "Nanthakumar",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Nanthakumar\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3316755
+    },
+    {
+      "bssid": "3E:3C:C4:6B:93:FA",
+      "ssid": "Viswanath\\xE2\\x80\\x99s iPhone",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Viswanath\\xE2\\x80\\x99s iPhone\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3316846
+    },
+    {
+      "bssid": "EE:21:75:61:4E:76",
+      "ssid": "Redmi Note 13",
+      "risk_score": 10,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-002",
+          "severity": "LOW",
+          "title": "Moderate Signal Overspill",
+          "description": "Signal of -63 dBm extends moderately beyond intended area.",
+          "recommendation": "Consider reducing transmit power slightly to minimize attack surface.",
+          "cvss_score": 2.5
+        }
+      ],
+      "recommendations": [
+        "Consider reducing transmit power slightly to minimize attack surface.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Redmi Note 13\" meets current security best practices (score: 10/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3316975
+    },
+    {
+      "bssid": "FE:A0:BA:08:31:65",
+      "ssid": "Madhubalan ",
+      "risk_score": 10,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-002",
+          "severity": "LOW",
+          "title": "Moderate Signal Overspill",
+          "description": "Signal of -55 dBm extends moderately beyond intended area.",
+          "recommendation": "Consider reducing transmit power slightly to minimize attack surface.",
+          "cvss_score": 2.5
+        }
+      ],
+      "recommendations": [
+        "Consider reducing transmit power slightly to minimize attack surface.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Madhubalan \" meets current security best practices (score: 10/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317075
+    },
+    {
+      "bssid": "7E:4E:C4:1E:18:4D",
+      "ssid": "pooju",
+      "risk_score": 10,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-002",
+          "severity": "LOW",
+          "title": "Moderate Signal Overspill",
+          "description": "Signal of -63 dBm extends moderately beyond intended area.",
+          "recommendation": "Consider reducing transmit power slightly to minimize attack surface.",
+          "cvss_score": 2.5
+        }
+      ],
+      "recommendations": [
+        "Consider reducing transmit power slightly to minimize attack surface.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"pooju\" meets current security best practices (score: 10/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317163
+    },
+    {
+      "bssid": "02:5A:0B:20:B3:B5",
+      "ssid": "poco ",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"poco \" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317227
+    },
+    {
+      "bssid": "3A:62:AB:11:18:AF",
+      "ssid": "Ridham",
+      "risk_score": 10,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-002",
+          "severity": "LOW",
+          "title": "Moderate Signal Overspill",
+          "description": "Signal of -58 dBm extends moderately beyond intended area.",
+          "recommendation": "Consider reducing transmit power slightly to minimize attack surface.",
+          "cvss_score": 2.5
+        }
+      ],
+      "recommendations": [
+        "Consider reducing transmit power slightly to minimize attack surface.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Ridham\" meets current security best practices (score: 10/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317301
+    },
+    {
+      "bssid": "D6:EC:78:62:DF:86",
+      "ssid": "STS",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"STS\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317366
+    },
+    {
+      "bssid": "82:AF:BC:5A:C0:04",
+      "ssid": "POCO X3 Pro",
+      "risk_score": 10,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-002",
+          "severity": "LOW",
+          "title": "Moderate Signal Overspill",
+          "description": "Signal of -61 dBm extends moderately beyond intended area.",
+          "recommendation": "Consider reducing transmit power slightly to minimize attack surface.",
+          "cvss_score": 2.5
+        }
+      ],
+      "recommendations": [
+        "Consider reducing transmit power slightly to minimize attack surface.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"POCO X3 Pro\" meets current security best practices (score: 10/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317447
+    },
+    {
+      "bssid": "D6:06:9A:C1:6C:12",
+      "ssid": "Apex2",
+      "risk_score": 17,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-001",
+          "severity": "MEDIUM",
+          "title": "High Signal Strength \u2014 Extends Beyond Premises",
+          "description": "Signal strength of -50 dBm indicates the network is accessible well beyond the intended area, increasing attack surface.",
+          "recommendation": "Reduce transmit power in router settings to limit coverage to your premises. Use directional antennas where possible.",
+          "cvss_score": 4.3
+        }
+      ],
+      "recommendations": [
+        "Reduce transmit power in router settings to limit coverage to your premises. Use directional antennas where possible.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Apex2\" meets current security best practices (score: 17/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.331753
+    },
+    {
+      "bssid": "5A:20:0F:38:D8:01",
+      "ssid": "Splish Splash",
+      "risk_score": 10,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-002",
+          "severity": "LOW",
+          "title": "Moderate Signal Overspill",
+          "description": "Signal of -61 dBm extends moderately beyond intended area.",
+          "recommendation": "Consider reducing transmit power slightly to minimize attack surface.",
+          "cvss_score": 2.5
+        }
+      ],
+      "recommendations": [
+        "Consider reducing transmit power slightly to minimize attack surface.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Splish Splash\" meets current security best practices (score: 10/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317614
+    },
+    {
+      "bssid": "00:FC:BA:32:72:A0",
+      "ssid": "\\x00\\x00\\x00\\x00",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"\\x00\\x00\\x00\\x00\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317676
+    },
+    {
+      "bssid": "00:FC:BA:32:72:A1",
+      "ssid": "PSG",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PSG\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.331774
+    },
+    {
+      "bssid": "92:F8:80:6A:22:DC",
+      "ssid": "Spark \\xF0\\x9F\\x92\\x99",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Spark \\xF0\\x9F\\x92\\x99\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317804
+    },
+    {
+      "bssid": "5A:47:DC:66:54:9E",
+      "ssid": "iQOO Z9s 5G",
+      "risk_score": 10,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-002",
+          "severity": "LOW",
+          "title": "Moderate Signal Overspill",
+          "description": "Signal of -61 dBm extends moderately beyond intended area.",
+          "recommendation": "Consider reducing transmit power slightly to minimize attack surface.",
+          "cvss_score": 2.5
+        }
+      ],
+      "recommendations": [
+        "Consider reducing transmit power slightly to minimize attack surface.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"iQOO Z9s 5G\" meets current security best practices (score: 10/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317876
+    },
+    {
+      "bssid": "0E:3A:DB:3D:39:0A",
+      "ssid": "Dumari",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Dumari\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1772015540.3317935
+    }
+  ],
+  "recommendations": [
+    "Use a VPN when connecting to public or untrusted WiFi networks.",
+    "Enable firewall on all devices when using wireless networks.",
+    "Regularly scan your network environment for new unauthorized access points."
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "report_type": "WiFi Security Assessment",
+  "generated_at": "2026-03-11 22:30:18",
+  "generated_timestamp": 1773268218.175385,
+  "version": "1.0",
+  "summary": {
+    "total_networks": 14,
+    "environment_risk_level": "SAFE",
+    "average_risk_score": 9.6,
+    "open_networks": 1,
+    "wep_networks": 0,
+    "wps_enabled_count": 0,
+    "encryption_distribution": {
+      "WPA2": 13,
+      "Open": 1
+    },
+    "risk_distribution": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 0,
+      "SAFE": 13
+    }
+  },
+  "networks": [
+    {
+      "id": 204,
+      "scan_id": 23,
+      "bssid": "DA:FC:4F:1B:3B:01",
+      "ssid": "OPPO F31 5G",
+      "channel": 11,
+      "frequency": 2.462,
+      "signal_strength": -50,
+      "signal_percent": 100,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 24.0,
+      "extra": {},
+      "last_seen": 1773267546.374272
+    },
+    {
+      "id": 205,
+      "scan_id": 23,
+      "bssid": "B0:1F:8C:15:15:B0",
+      "ssid": "PSG",
+      "channel": 36,
+      "frequency": 5.18,
+      "signal_strength": -93,
+      "signal_percent": 14,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3743527
+    },
+    {
+      "id": 206,
+      "scan_id": 23,
+      "bssid": "B0:1F:8C:14:67:70",
+      "ssid": "PSG",
+      "channel": 124,
+      "frequency": 5.62,
+      "signal_strength": -86,
+      "signal_percent": 28,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3744128
+    },
+    {
+      "id": 207,
+      "scan_id": 23,
+      "bssid": "B0:1F:8C:15:0E:F0",
+      "ssid": "PSG",
+      "channel": 132,
+      "frequency": 5.66,
+      "signal_strength": -84,
+      "signal_percent": 32,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3744712
+    },
+    {
+      "id": 208,
+      "scan_id": 23,
+      "bssid": "FA:80:3D:0F:58:BA",
+      "ssid": "Rigaswar\\xE2\\x80\\x99s iPhone",
+      "channel": 6,
+      "frequency": 2.437,
+      "signal_strength": -59,
+      "signal_percent": 82,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3745303
+    },
+    {
+      "id": 209,
+      "scan_id": 23,
+      "bssid": "06:E0:F7:87:76:A2",
+      "ssid": "Umesh_here",
+      "channel": 11,
+      "frequency": 2.462,
+      "signal_strength": -83,
+      "signal_percent": 34,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 24.0,
+      "extra": {},
+      "last_seen": 1773267546.374582
+    },
+    {
+      "id": 210,
+      "scan_id": 23,
+      "bssid": "B0:1F:8C:14:67:60",
+      "ssid": "PSG",
+      "channel": 11,
+      "frequency": 2.462,
+      "signal_strength": -81,
+      "signal_percent": 38,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3746495
+    },
+    {
+      "id": 211,
+      "scan_id": 23,
+      "bssid": "42:6A:1A:8C:E5:A8",
+      "ssid": "OnePlus Nord 4",
+      "channel": 149,
+      "frequency": 5.745,
+      "signal_strength": -28,
+      "signal_percent": 100,
+      "encryption": "Open",
+      "auth_type": "None",
+      "cipher": "Unknown",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.374697
+    },
+    {
+      "id": 212,
+      "scan_id": 23,
+      "bssid": "20:B5:C6:B0:BE:44",
+      "ssid": "JioAirfiberA6",
+      "channel": 52,
+      "frequency": 5.26,
+      "signal_strength": -91,
+      "signal_percent": 18,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3747468
+    },
+    {
+      "id": 213,
+      "scan_id": 23,
+      "bssid": "48:2F:6B:88:59:30",
+      "ssid": "PSG",
+      "channel": 64,
+      "frequency": 5.32,
+      "signal_strength": -93,
+      "signal_percent": 14,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.374797
+    },
+    {
+      "id": 214,
+      "scan_id": 23,
+      "bssid": "BC:E6:7C:65:F0:8C",
+      "ssid": "PULI-VISAKA",
+      "channel": 104,
+      "frequency": 5.52,
+      "signal_strength": -91,
+      "signal_percent": 18,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3748493
+    },
+    {
+      "id": 215,
+      "scan_id": 23,
+      "bssid": "B0:1F:8C:14:69:F0",
+      "ssid": "PSG",
+      "channel": 36,
+      "frequency": 5.18,
+      "signal_strength": -94,
+      "signal_percent": 12,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "5GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3748922
+    },
+    {
+      "id": 216,
+      "scan_id": 23,
+      "bssid": "C2:BB:E7:62:41:FC",
+      "ssid": "OnePlus Nord CE 3 Lite 5G",
+      "channel": 1,
+      "frequency": 2.412,
+      "signal_strength": -85,
+      "signal_percent": 30,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3749435
+    },
+    {
+      "id": 217,
+      "scan_id": 23,
+      "bssid": "B0:1F:8C:15:0E:E0",
+      "ssid": "PSG",
+      "channel": 6,
+      "frequency": 2.437,
+      "signal_strength": -86,
+      "signal_percent": 28,
+      "encryption": "WPA2",
+      "auth_type": "WPA2-PSK",
+      "cipher": "CCMP",
+      "wps_enabled": false,
+      "hidden": false,
+      "vendor": "",
+      "band": "2.4GHz",
+      "standard": "",
+      "max_rate": 6.0,
+      "extra": {},
+      "last_seen": 1773267546.3749926
+    }
+  ],
+  "assessments": [
+    {
+      "bssid": "DA:FC:4F:1B:3B:01",
+      "ssid": "OPPO F31 5G",
+      "risk_score": 17,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-001",
+          "severity": "MEDIUM",
+          "title": "High Signal Strength \u2014 Extends Beyond Premises",
+          "description": "Signal strength of -50 dBm indicates the network is accessible well beyond the intended area, increasing attack surface.",
+          "recommendation": "Reduce transmit power in router settings to limit coverage to your premises. Use directional antennas where possible.",
+          "cvss_score": 4.3
+        }
+      ],
+      "recommendations": [
+        "Reduce transmit power in router settings to limit coverage to your premises. Use directional antennas where possible.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"OPPO F31 5G\" meets current security best practices (score: 17/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.3755627
+    },
+    {
+      "bssid": "B0:1F:8C:15:15:B0",
+      "ssid": "PSG",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PSG\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.3755722
+    },
+    {
+      "bssid": "B0:1F:8C:14:67:70",
+      "ssid": "PSG",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PSG\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.3755789
+    },
+    {
+      "bssid": "B0:1F:8C:15:0E:F0",
+      "ssid": "PSG",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PSG\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.3755844
+    },
+    {
+      "bssid": "FA:80:3D:0F:58:BA",
+      "ssid": "Rigaswar\\xE2\\x80\\x99s iPhone",
+      "risk_score": 10,
+      "risk_level": "SAFE",
+      "vulnerabilities": [
+        {
+          "id": "SIG-002",
+          "severity": "LOW",
+          "title": "Moderate Signal Overspill",
+          "description": "Signal of -59 dBm extends moderately beyond intended area.",
+          "recommendation": "Consider reducing transmit power slightly to minimize attack surface.",
+          "cvss_score": 2.5
+        }
+      ],
+      "recommendations": [
+        "Consider reducing transmit power slightly to minimize attack surface.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Rigaswar\\xE2\\x80\\x99s iPhone\" meets current security best practices (score: 10/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.3755949
+    },
+    {
+      "bssid": "06:E0:F7:87:76:A2",
+      "ssid": "Umesh_here",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"Umesh_here\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.375602
+    },
+    {
+      "bssid": "B0:1F:8C:14:67:60",
+      "ssid": "PSG",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PSG\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.375608
+    },
+    {
+      "bssid": "42:6A:1A:8C:E5:A8",
+      "ssid": "OnePlus Nord 4",
+      "risk_score": 52,
+      "risk_level": "MEDIUM",
+      "vulnerabilities": [
+        {
+          "id": "ENC-001",
+          "severity": "CRITICAL",
+          "title": "No Encryption (Open Network)",
+          "description": "This network transmits all data in plaintext. Anyone nearby can capture and read all traffic, including passwords, messages, and sensitive data.",
+          "recommendation": "Enable WPA2 or WPA3 encryption immediately. Open networks should only be used for public guest access with a captive portal.",
+          "cvss_score": 9.8
+        },
+        {
+          "id": "SIG-001",
+          "severity": "MEDIUM",
+          "title": "High Signal Strength \u2014 Extends Beyond Premises",
+          "description": "Signal strength of -28 dBm indicates the network is accessible well beyond the intended area, increasing attack surface.",
+          "recommendation": "Reduce transmit power in router settings to limit coverage to your premises. Use directional antennas where possible.",
+          "cvss_score": 4.3
+        }
+      ],
+      "recommendations": [
+        "Enable WPA2 or WPA3 encryption immediately. Open networks should only be used for public guest access with a captive portal.",
+        "Reduce transmit power in router settings to limit coverage to your premises. Use directional antennas where possible.",
+        "Enable WPA2 or WPA3 encryption on your router.",
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"OnePlus Nord 4\" has moderate security concerns (score: 52/100). 1 medium-severity issues found. Action recommended.",
+      "timestamp": 1773267546.3756204
+    },
+    {
+      "bssid": "20:B5:C6:B0:BE:44",
+      "ssid": "JioAirfiberA6",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"JioAirfiberA6\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.3756275
+    },
+    {
+      "bssid": "48:2F:6B:88:59:30",
+      "ssid": "PSG",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PSG\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.3756337
+    },
+    {
+      "bssid": "BC:E6:7C:65:F0:8C",
+      "ssid": "PULI-VISAKA",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PULI-VISAKA\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.37564
+    },
+    {
+      "bssid": "B0:1F:8C:14:69:F0",
+      "ssid": "PSG",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PSG\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.375645
+    },
+    {
+      "bssid": "C2:BB:E7:62:41:FC",
+      "ssid": "OnePlus Nord CE 3 Lite 5G",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"OnePlus Nord CE 3 Lite 5G\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.3756516
+    },
+    {
+      "bssid": "B0:1F:8C:15:0E:E0",
+      "ssid": "PSG",
+      "risk_score": 5,
+      "risk_level": "SAFE",
+      "vulnerabilities": [],
+      "recommendations": [
+        "Use a strong, unique passphrase (12+ characters, mixed case, numbers, symbols).",
+        "Keep router firmware updated to patch known vulnerabilities.",
+        "Change default router admin credentials."
+      ],
+      "summary": "Network \"PSG\" meets current security best practices (score: 5/100). Continue monitoring for changes.",
+      "timestamp": 1773267546.3756566
+    }
+  ],
+  "recommendations": [
+    "Open (unencrypted) networks detected in vicinity. Avoid transmitting sensitive data on these networks.",
+    "Use a VPN when connecting to public or untrusted WiFi networks.",
+    "Enable firewall on all devices when using wireless networks.",
+    "Regularly scan your network environment for new unauthorized access points."
+  ]
+}

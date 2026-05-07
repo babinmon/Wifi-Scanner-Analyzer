@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WiFi Audit Pro — Wireless Security Assessment</title>
+  <meta name="description"
+    content="Professional WiFi hotspot auditing and wireless risk assessment tool. Scan nearby networks, evaluate vulnerabilities, and generate security reports." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────────────────────────── -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <div class="nav-logo">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <circle cx="14" cy="14" r="13" stroke="#00d4ff" stroke-width="1.5" />
+          <path d="M14 20 L14 14" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" />
+          <path d="M8 16 Q14 8 20 16" stroke="#00d4ff" stroke-width="2" fill="none" stroke-linecap="round" />
+          <path d="M5 19 Q14 4 23 19" stroke="#00d4ff" stroke-width="1.5" fill="none" stroke-linecap="round"
+            opacity="0.5" />
+          <circle cx="14" cy="21" r="1.5" fill="#00d4ff" />
+        </svg>
+      </div>
+      <span class="brand-name">WiFi<span class="brand-accent">Audit</span> <span class="brand-pro">Pro</span></span>
+    </div>
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-tab="dashboard" id="tab-dashboard">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="7" height="7" />
+          <rect x="14" y="3" width="7" height="7" />
+          <rect x="14" y="14" width="7" height="7" />
+          <rect x="3" y="14" width="7" height="7" />
+        </svg>
+        Dashboard
+      </button>
+      <button class="nav-tab" data-tab="scan" id="tab-scan">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.35-4.35" />
+        </svg>
+        Network Scan
+      </button>
+      <button class="nav-tab" data-tab="mynetwork" id="tab-mynetwork">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M1.05 1h4l2.68 12.39 4.27-8.79H16l-1.36 5.57a10 10 0 1 1-6.52 4.82" />
+        </svg>
+        My Network
+      </button>
+      <button class="nav-tab" data-tab="reports" id="tab-reports">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+          <polyline points="14 2 14 8 20 8" />
+          <line x1="16" y1="13" x2="8" y2="13" />
+          <line x1="16" y1="17" x2="8" y2="17" />
+          <polyline points="10 9 9 9 8 9" />
+        </svg>
+        Reports
+      </button>
+      <button class="nav-tab" data-tab="history" id="tab-history">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10" />
+          <polyline points="12 6 12 12 16 14" />
+        </svg>
+        History
+      </button>
+    </div>
+    <div class="nav-status">
+      <div class="status-dot" id="status-dot"></div>
+      <span class="status-text" id="status-text">Connecting...</span>
+    </div>
+  </nav>
+
+  <!-- ─── TOAST ─────────────────────────────────────────────────────────────── -->
+  <div id="toast-container"></div>
+
+  <!-- ─── MAIN CONTENT ─────────────────────────────────────────────────────── -->
+  <main class="main-content">
+
+    <!-- ── DASHBOARD TAB ──────────────────────────────────────────────── -->
+    <section class="tab-panel active" id="panel-dashboard">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-bg">
+          <div class="radar-ring r1"></div>
+          <div class="radar-ring r2"></div>
+          <div class="radar-ring r3"></div>
+          <div class="radar-sweep"></div>
+          <div class="hero-grid"></div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            WIRELESS SECURITY PLATFORM
+          </div>
+          <h1 class="hero-title">WiFi Hotspot Audit<br /><span class="gradient-text">& Risk Assessment</span></h1>
+          <p class="hero-desc">Discover, analyze, and secure wireless networks using Kismet, Aircrack-ng, and advanced
+            threat intelligence. Generate professional security reports in seconds.</p>
+          <div class="hero-actions">
+            <button class="btn-primary btn-glow" onclick="switchTab('scan')">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.35-4.35" />
+              </svg>
+              Start Network Scan
+            </button>
+            <button class="btn-secondary" onclick="switchTab('mynetwork')">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1.05 1h4l2.68 12.39 4.27-8.79H16l-1.36 5.57" />
+                <circle cx="18" cy="18" r="4" />
+              </svg>
+              Check My Network
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="stats-grid" id="dashboard-stats">
+        <div class="stat-card">
+          <div class="stat-icon stat-blue">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1.05 1h4l2.68 12.39 4.27-8.79H16l-1.36 5.57a10 10 0 1 1-6.52 4.82" />
+            </svg>
+          </div>
+          <div class="stat-info">
+            <div class="stat-value" id="stat-total">—</div>
+            <div class="stat-label">Networks Found</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon stat-red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+              <line x1="12" y1="9" x2="12" y2="13" />
+              <line x1="12" y1="17" x2="12.01" y2="17" />
+            </svg>
+          </div>
+          <div class="stat-info">
+            <div class="stat-value" id="stat-critical">—</div>
+            <div class="stat-label">Critical Threats</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon stat-yellow">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <div class="stat-info">
+            <div class="stat-value" id="stat-open">—</div>
+            <div class="stat-label">Open Networks</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon stat-green">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <div class="stat-info">
+            <div class="stat-value" id="stat-risk">—</div>
+            <div class="stat-label">Avg Risk Score</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts Row -->
+      <div class="charts-grid" id="dashboard-charts" style="display:none">
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3>Encryption Distribution</h3>
+            <span class="chart-sub">By Protocol</span>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="chart-encryption"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3>Risk Distribution</h3>
+            <span class="chart-sub">Severity Levels</span>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="chart-risk"></canvas>
+          </div>
+        </div>
+        <div class="chart-card chart-wide">
+          <div class="chart-header">
+            <h3>Signal Strength</h3>
+            <span class="chart-sub">All Networks (dBm)</span>
+          </div>
+          <div class="chart-wrapper chart-bar-wrapper">
+            <canvas id="chart-signal"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="empty-state" id="dashboard-empty">
+        <div class="empty-icon">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.35-4.35" />
+          </svg>
+        </div>
+        <h3>No Scan Data Yet</h3>
+        <p>Run a network scan to see your security dashboard populate with real-time data and visual analytics.</p>
+        <button class="btn-primary" onclick="switchTab('scan')">Run First Scan</button>
+      </div>
+    </section>
+
+    <!-- ── SCAN TAB ───────────────────────────────────────────────────── -->
+    <section class="tab-panel" id="panel-scan">
+      <div class="panel-header">
+        <h2 class="panel-title">Network Scanner</h2>
+        <p class="panel-sub">Discover and analyze all nearby WiFi access points</p>
+      </div>
+
+      <div class="scan-controls glass-card">
+        <div class="scan-options">
+          <div class="form-group">
+            <label class="form-label">Interface</label>
+            <select class="form-select" id="scan-interface">
+              <option value="auto">Auto Detect</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Scan Method</label>
+            <select class="form-select" id="scan-method">
+              <option value="auto">Auto (Best Available)</option>
+              <option value="iwlist">iwlist (Native)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Duration</label>
+            <select class="form-select" id="scan-duration">
+              <option value="10">10 seconds</option>
+              <option value="15" selected>15 seconds</option>
+              <option value="30">30 seconds</option>
+              <option value="60">60 seconds</option>
+            </select>
+          </div>
+          <div class="scan-btn-group">
+            <button class="btn-primary btn-scan" id="btn-scan-start" onclick="startScan()">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.35-4.35" />
+              </svg>
+              Start Scan
+            </button>
+            <button class="btn-danger" id="btn-scan-stop" onclick="stopScan()" style="display:none">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" />
+              </svg>
+              Stop
+            </button>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="scan-progress-wrap" id="scan-progress-wrap" style="display:none">
+          <div class="scan-progress-bar">
+            <div class="scan-progress-fill" id="scan-progress-fill"></div>
+          </div>
+          <div class="scan-progress-msg" id="scan-progress-msg">Initializing...</div>
+        </div>
+      </div>
+
+      <!-- Tool Status Badges -->
+      <div class="tool-badges" id="tool-badges">
+        <div class="tool-badge" id="badge-aircrack">
+          <span class="badge-dot badge-unknown"></span>
+          Aircrack-ng
+        </div>
+        <div class="tool-badge" id="badge-interface">
+          <span class="badge-dot badge-unknown"></span>
+          <span id="badge-iface-name">Interface</span>
+        </div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar glass-card" id="filter-bar" style="display:none">
+        <div class="filter-left">
+          <span class="filter-count" id="filter-count">0 networks</span>
+          <div class="filter-btns">
+            <button class="filter-btn active" data-filter="all" onclick="filterNetworks('all', this)">All</button>
+            <button class="filter-btn" data-filter="critical"
+              onclick="filterNetworks('critical', this)">Critical</button>
+            <button class="filter-btn" data-filter="open" onclick="filterNetworks('open', this)">Open</button>
+            <button class="filter-btn" data-filter="wep" onclick="filterNetworks('wep', this)">WEP</button>
+            <button class="filter-btn" data-filter="wps" onclick="filterNetworks('wps', this)">WPS</button>
+            <button class="filter-btn" data-filter="secure" onclick="filterNetworks('secure', this)">Secure</button>
+          </div>
+        </div>
+        <div class="filter-right">
+          <input class="filter-search" type="text" id="filter-search" placeholder="Search SSID / BSSID..."
+            oninput="filterSearch(this.value)" />
+          <button class="btn-secondary btn-sm" onclick="generateReport()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+            </svg>
+            Generate Report
+          </button>
+        </div>
+      </div>
+
+      <!-- Networks Grid -->
+      <div class="networks-grid" id="networks-grid"></div>
+
+      <div class="empty-state scan-empty" id="scan-empty">
+        <div class="scanner-anim">
+          <div class="scanner-circle s1"></div>
+          <div class="scanner-circle s2"></div>
+          <div class="scanner-circle s3"></div>
+          <div class="scanner-dot"></div>
+        </div>
+        <h3>Ready to Scan</h3>
+        <p>Press <strong>Start Scan</strong> to discover nearby WiFi networks and evaluate their security posture.</p>
+      </div>
+    </section>
+
+    <!-- ── MY NETWORK TAB ─────────────────────────────────────────────── -->
+    <section class="tab-panel" id="panel-mynetwork">
+      <div class="panel-header">
+        <h2 class="panel-title">My Network Check</h2>
+        <p class="panel-sub">Analyze the security of your own connected WiFi network</p>
+      </div>
+
+      <div class="mynet-layout">
+        <div class="mynet-left">
+          <div class="glass-card mynet-form">
+            <h3 class="form-section-title">Network Details</h3>
+            <p class="form-hint">We'll auto-detect your current connection, or fill in details manually.</p>
+
+            <div class="form-group">
+              <label class="form-label">Network SSID</label>
+              <input class="form-input" type="text" id="mynet-ssid" placeholder="e.g. HomeNetwork_5G" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">BSSID (MAC Address)</label>
+              <input class="form-input" type="text" id="mynet-bssid" placeholder="e.g. AA:BB:CC:DD:EE:FF" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Encryption</label>
+                <select class="form-select" id="mynet-encryption">
+                  <option value="">Auto Detect</option>
+                  <option value="WPA3">WPA3</option>
+                  <option value="WPA2">WPA2</option>
+                  <option value="WPA">WPA</option>
+                  <option value="WEP">WEP</option>
+                  <option value="Open">Open / None</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">WPS Enabled?</label>
+                <select class="form-select" id="mynet-wps">
+                  <option value="">Unknown</option>
+                  <option value="true">Yes</option>
+                  <option value="false">No</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Channel</label>
+                <input class="form-input" type="number" id="mynet-channel" placeholder="e.g. 6" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Signal (dBm)</label>
+                <input class="form-input" type="number" id="mynet-signal" placeholder="e.g. -55" />
+              </div>
+            </div>
+
+            <div class="mynet-btn-row">
+              <button class="btn-secondary" onclick="autoDetectNetwork()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M12 2v2" />
+                  <path d="M12 20v2" />
+                  <path d="M4.22 4.22l1.42 1.42" />
+                  <path d="M18.36 18.36l1.42 1.42" />
+                  <path d="M2 12h2" />
+                  <path d="M20 12h2" />
+                  <path d="M4.22 19.78l1.42-1.42" />
+                  <path d="M18.36 5.64l1.42-1.42" />
+                </svg>
+                Auto-Detect
+              </button>
+              <button class="btn-primary" onclick="analyzeMyNetwork()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+                Analyze Security
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mynet-right">
+          <div id="mynet-result-wrap" style="display:none">
+            <!-- Filled by JS -->
+          </div>
+          <div class="empty-state mynet-empty" id="mynet-empty">
+            <div class="shield-anim">
+              <svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3>Enter Your Network Details</h3>
+            <p>Fill in or auto-detect your network information to receive a detailed security assessment with actionable
+              recommendations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── REPORTS TAB ─────────────────────────────────────────────────── -->
+    <section class="tab-panel" id="panel-reports">
+      <div class="panel-header">
+        <h2 class="panel-title">Security Reports</h2>
+        <p class="panel-sub">Generate professional PDF and JSON security assessment reports</p>
+      </div>
+
+      <div class="reports-layout">
+        <div class="glass-card report-generate-card">
+          <div class="report-gen-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+            </svg>
+          </div>
+          <h3>Generate Assessment Report</h3>
+          <p>Based on the latest scan results, generate a comprehensive security assessment report with vulnerability
+            details, risk scores, and remediation recommendations.</p>
+          <button class="btn-primary btn-glow" onclick="generateReport()" id="btn-gen-report">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+            </svg>
+            Generate Report
+          </button>
+        </div>
+
+        <div id="report-result-card" class="glass-card report-result" style="display:none">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+
+      <div id="report-viewer" style="display:none">
+        <!-- Report content rendered here -->
+      </div>
+    </section>
+
+    <!-- ── HISTORY TAB ─────────────────────────────────────────────────── -->
+    <section class="tab-panel" id="panel-history">
+      <div class="panel-header">
+        <h2 class="panel-title">Scan History</h2>
+        <p class="panel-sub">View and revisit previous wireless security scans</p>
+      </div>
+      <div class="history-list" id="history-list">
+        <div class="loading-spinner">
+          <div class="spinner"></div><span>Loading history...</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── NETWORK DETAIL MODAL ───────────────────────────────────────────── -->
+  <div class="modal-backdrop" id="modal-backdrop" onclick="closeModal()"></div>
+  <div class="modal" id="network-modal">
+    <div class="modal-header">
+      <h3 class="modal-title" id="modal-title">Network Details</h3>
+      <button class="modal-close" onclick="closeModal()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/charts.js"></script>
+  <script src="/static/js/scanner.js"></script>
+  <script src="/static/js/report.js"></script>
+</body>
+
+</html>
